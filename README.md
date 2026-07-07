@@ -58,10 +58,12 @@ LED-Blinker-KiCad/
 
 
 ### PCB Layout
-<img width="1920" height="1080" alt="Screenshot (485)" src="https://github.com/user-attachments/assets/cb1fc8ab-485a-4d00-9943-3ab6c9591ea6" />
+<img width="1920" height="1080" alt="Screenshot (484)" src="https://github.com/user-attachments/assets/98bf8125-b9f7-48de-87fc-a9994cd1e1dd" />
+
 
 ### 3D View
-<img width="1920" height="1080" alt="Screenshot (484)" src="https://github.com/user-attachments/assets/98bf8125-b9f7-48de-87fc-a9994cd1e1dd" />
+<img width="1920" height="1080" alt="Screenshot (485)" src="https://github.com/user-attachments/assets/cb1fc8ab-485a-4d00-9943-3ab6c9591ea6" />
+
 
 ## Tools Used
 
