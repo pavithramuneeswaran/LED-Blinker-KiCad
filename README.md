@@ -53,13 +53,16 @@ LED-Blinker-KiCad/
 ## Screenshots
 
 ### Schematic
-![Schematic](schematic.png)
+<img width="1920" height="1080" alt="Screenshot (483)" src="https://github.com/user-attachments/assets/9f12acd3-4895-427b-b067-1a074a3a752d" />
+
+
 
 ### PCB Layout
-![PCB Layout](pcb-layout.png)
+<img width="1920" height="1080" alt="Screenshot (485)" src="https://github.com/user-attachments/assets/cb1fc8ab-485a-4d00-9943-3ab6c9591ea6" />
 
 ### 3D View
-![3D View](3d-view.png)
+<img width="1920" height="1080" alt="Screenshot (484)" src="https://github.com/user-attachments/assets/98bf8125-b9f7-48de-87fc-a9994cd1e1dd" />
+
 ## Tools Used
 
 - [KiCad EDA](https://www.kicad.org/) — Free and open source PCB design software
@@ -68,4 +71,4 @@ LED-Blinker-KiCad/
 
 ## License
 
-MIT License — feel free to use and modify this design.<img width="1920" height="1080" alt="Screenshot (483)" src="https://github.com/user-attachments/assets/9f12acd3-4895-427b-b067-1a074a3a752d" />
+MIT License — feel free to use and modify this design.
